@@ -1,0 +1,17 @@
+{
+  "name": "profile-cards",
+  "private": true,
+  "type": "module",
+  "description": "Draws the GitHub profile README cards out of contribution squares.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node serve.mjs"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "simple-icons": "^16.41.0"
+  }
+}

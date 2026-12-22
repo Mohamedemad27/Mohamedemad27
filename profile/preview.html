@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile preview</title>
+<style>
+  body { margin: 0; font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0d1117; color: #e6edf3; }
+  body.light { background: #ffffff; color: #1f2328; }
+  .bar { position: sticky; top: 0; z-index: 1; display: flex; gap: 8px; align-items: center; justify-content: center; padding: 10px; background: inherit; border-bottom: 1px solid #30363d; }
+  body.light .bar { border-color: #d0d7de; }
+  button { font: inherit; padding: 5px 14px; border-radius: 6px; border: 1px solid #30363d; background: transparent; color: inherit; cursor: pointer; }
+  body.light button { border-color: #d0d7de; }
+  button[aria-pressed="true"] { background: #30363d; color: #fff; }
+  .note { opacity: .7; margin-left: 8px; }
+  main { max-width: 838px; margin: 24px auto 48px; padding: 0 16px; }
+  p { margin: 0 0 16px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="bar"><button data-t="dark">Dark</button><button data-t="light">Light</button><span class="note">Live data · built 2026-12-22</span></div>
+<main>
+<p align="center"><img data-base="header" src="cards/header-dark.svg" alt="Mohamed Emad: portrait and name drawn in contribution squares" width="100%"></p>
+<p align="center"><img data-base="about" src="cards/about-dark.svg" alt="About: Back End Developer at Trusted-IT (TIT) since January 2026 · Building core banking APIs, integrations and credit scoring · Open source: hilal, a Dynamic Island–style notch for Windows · Into Clean Architecture, DDD, CQRS and microservices · Trained at CIB Egypt, Arab African International Bank and Orange Egypt · Shipping software since October 2022" width="100%"></p>
+<p align="center"><img data-base="stack" src="cards/stack-dark.svg" alt="Stack: C#, .NET, ASP.NET Core, SQL Server, EF Core, RabbitMQ, Elasticsearch, Redis, Docker, Keycloak, Rust, React, TypeScript, Python, Flutter, Git" width="100%"></p>
+<p align="center"><img data-base="stats" src="cards/stats-dark.svg" alt="Commits (past year): 481, Pull requests (all time): 180, Issues (all time): 1, Stars (earned): 3, Repos (public): 29" width="100%"></p>
+<p align="center"><img data-base="languages" src="cards/languages-dark.svg" alt="Languages: Dart 27.0%, Python 21.4%, TypeScript 14.6%, Rust 12.5%, HTML 7.8%, C# 5.0%, JavaScript 4.9%, Other 6.8%" width="100%"></p>
+<p align="center"><img data-base="streak" src="cards/streak-dark.svg" alt="1154 contributions in the last year. Longest streak: 17 days. Current streak: 14 days." width="100%"></p>
+<p align="center">
+<a href="https://github.com/Mohamedemad27/hilal"><img data-base="project-1" src="cards/project-1-dark.svg" alt="hilal: A Dynamic Island–style notch for Windows, written in Rust" width="49%"></a>
+<a href="https://github.com/Mohamedemad27/egypt-payments-gateway"><img data-base="project-2" src="cards/project-2-dark.svg" alt="egypt-payments-gateway: A .NET payments backend for Paymob and Kashier, with signed webhooks, idempotency and reconciliation." width="49%"></a>
+</p>
+<p align="center">
+<a href="https://github.com/Mohamedemad27/watheq-scanner"><img data-base="project-3" src="cards/project-3-dark.svg" alt="watheq-scanner: Turns a law office&#39;s paper files into an organised digital archive, one PDF per document." width="49%"></a>
+<a href="https://github.com/Mohamedemad27/wasla"><img data-base="project-4" src="cards/project-4-dark.svg" alt="wasla: Your private line to Claude Code: drive Claude Code on your computer from your phone. Self-hosted, Tailscale-only, fingerprint/PIN lock." width="49%"></a>
+</p>
+<p align="center">
+<a href="https://instagram.com/mohamedemad6648"><img data-base="link-instagram" src="cards/link-instagram-dark.svg" alt="Instagram: @mohamedemad6648" width="24%"></a>
+<a href="https://github.com/Mohamedemad27"><img data-base="link-github" src="cards/link-github-dark.svg" alt="GitHub: @Mohamedemad27" width="24%"></a>
+<a href="https://www.linkedin.com/in/mohamed-emad-eldin-fathey"><img data-base="link-linkedin" src="cards/link-linkedin-dark.svg" alt="LinkedIn: in/mohamed-emad-eldin-fathey" width="24%"></a>
+</p>
+<p align="center"><img data-base="footer" src="cards/footer-dark.svg" alt="git push origin main: Everything up-to-date" width="100%"></p>
+</main>
+<script>
+  const set = (t) => {
+    document.body.className = t;
+    document.querySelectorAll('img[data-base]').forEach((i) => { i.src = 'cards/' + i.dataset.base + '-' + t + '.svg'; });
+    document.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.t === t)));
+    history.replaceState(null, '', '?theme=' + t);
+  };
+  document.querySelectorAll('button').forEach((b) => { b.onclick = () => set(b.dataset.t); });
+  set(new URLSearchParams(location.search).get('theme') === 'light' ? 'light' : 'dark');
+</script>
+</body>
+</html>

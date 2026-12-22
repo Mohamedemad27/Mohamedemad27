@@ -1,0 +1,54 @@
+{
+  "username": "Mohamedemad27",
+  "name": "Mohamed Emad",
+  "tagline": "Backend developer, banking and fintech",
+  "location": "C# and ASP.NET Core · Back End Developer at Trusted-IT",
+  "theme": "red",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.55, "y": 0.42, "size": 0.84 },
+    "ignoreSaturatedAbove": 0.75,
+    "floor": 0.19,
+    "sharpen": 0.5,
+    "gamma": 0.6
+  },
+  "about": [
+    "Back End Developer at Trusted-IT (TIT) since January 2026",
+    "Building core banking APIs, integrations and credit scoring",
+    "Open source: hilal, a Dynamic Island–style notch for Windows",
+    "Into Clean Architecture, DDD, CQRS and microservices",
+    "Trained at CIB Egypt, Arab African International Bank and Orange Egypt",
+    "Shipping software since October 2022"
+  ],
+  "stack": [
+    "C#",
+    ".NET",
+    { "name": "ASP.NET Core", "icon": "dotnet" },
+    { "name": "SQL Server", "text": "SQL" },
+    { "name": "EF Core", "text": "EF" },
+    "RabbitMQ",
+    "Elasticsearch",
+    "Redis",
+    "Docker",
+    "Keycloak",
+    "Rust",
+    "React",
+    "TypeScript",
+    "Python",
+    "Flutter",
+    "Git"
+  ],
+  "projects": [
+    { "repo": "hilal" },
+    { "repo": "egypt-payments-gateway", "description": "A .NET payments backend for Paymob and Kashier, with signed webhooks, idempotency and reconciliation." },
+    { "repo": "watheq-scanner", "description": "Turns a law office's paper files into an organised digital archive, one PDF per document." },
+    { "repo": "wasla" }
+  ],
+  "links": {
+    "instagram": "mohamedemad6648",
+    "linkedin": "mohamed-emad-eldin-fathey"
+  },
+  "languages": {
+    "exclude": ["Jupyter Notebook"]
+  }
+}

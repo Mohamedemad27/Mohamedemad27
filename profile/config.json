@@ -1,8 +1,8 @@
 {
   "username": "Mohamedemad27",
   "name": "Mohamed Emad",
-  "tagline": "Backend developer, banking and fintech",
-  "location": "C# and ASP.NET Core · Back End Developer at Trusted-IT",
+  "tagline": "Software Engineer, banking and fintech",
+  "location": "C# and ASP.NET Core · Trusted-IT",
   "theme": "red",
   "avatar": {
     "file": "avatar.jpg",
@@ -13,7 +13,7 @@
     "gamma": 0.6
   },
   "about": [
-    "Back End Developer at Trusted-IT (TIT) since January 2026",
+    "Software Engineer at Trusted-IT (TIT) since January 2026",
     "Building core banking APIs, integrations and credit scoring",
     "Open source: hilal, a Dynamic Island–style notch for Windows",
     "Into Clean Architecture, DDD, CQRS and microservices",

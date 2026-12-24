@@ -6,11 +6,11 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Stack: C#, .NET, ASP.NET Core, SQL Server, EF Core, RabbitMQ, Elasticsearch, Redis, Docker, Keycloak, Rust, React, TypeScript, Python, Flutter, Git" width="100%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Commits (past year): 485, Pull requests (all time): 147, Issues (all time): 1, Stars (earned): 3, Repos (public): 29" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Commits (past year): 487, Pull requests (all time): 149, Issues (all time): 1, Stars (earned): 3, Repos (public): 29" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages: Dart 26.9%, Python 21.3%, TypeScript 14.5%, Rust 12.5%, HTML 7.8%, JavaScript 5.2%, C# 5.0%, Other 6.8%" width="100%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="1158 contributions in the last year. Longest streak: 17 days. Current streak: 15 days." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="1164 contributions in the last year. Longest streak: 17 days. Current streak: 15 days." width="100%"></picture></p>
 
 <p align="center">
 <a href="https://github.com/Mohamedemad27/hilal"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" alt="hilal: A Dynamic Island–style notch for Windows, written in Rust" width="49%"></picture></a>

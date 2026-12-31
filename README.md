@@ -10,7 +10,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages: C# 76.0%, Dart 6.3%, Python 5.2%, Rust 3.7%, TypeScript 3.4%, HTML 1.9%, JavaScript 1.3%, Other 2.2%" width="100%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="1189 contributions in the last year. Longest streak: 19 days. Current streak: 1 days." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="1191 contributions in the last year. Longest streak: 19 days. Current streak: 2 days." width="100%"></picture></p>
 
 <p align="center">
 <a href="https://github.com/Mohamedemad27/hilal"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" alt="hilal: A Dynamic Island–style notch for Windows, written in Rust" width="49%"></picture></a>
